@@ -2,6 +2,10 @@
 
 # Laravel Go PWA Favicon
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-pwa-favicon?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-pwa-favicon/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-pwa-favicon/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-pwa-favicon/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-pwa-favicon?style=flat-square)](LICENSE.md)
+
 A PWA favicon set for [Laravel for Go](https://go.laravel.com), on top of [laravel-go-favicon](https://github.com/jeffersongoncalves/laravel-go-favicon): a `/manifest.json` web app manifest whose icons come from the Vite build, plus the manifest link, `theme-color` and Apple web app `<head>` tags.
 
 Go port of [jeffersongoncalves/laravel-pwa-favicon](https://github.com/jeffersongoncalves/laravel-pwa-favicon).
